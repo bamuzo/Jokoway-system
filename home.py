@@ -210,9 +210,7 @@ elif st.session_state['page'] == 'ai':
             response = "D06 is on the same path as the H Bus, you can use the hourly H Bus to get there, or follow its path via walking!"
         elif "p19a" in msg:
             response = "You can go to p19a by following the road Jalan Amal or the road Lingarkan Ilmu"
-        if "n28a" and "centerpoint" or "center point" in msg:
-            response = "To go from Center point to N28a, Follow the Lingarkan Ilmu road for approximatley 450 meters until you find an uphill road, Follow that road for 200 meters, and you'll be at N28a!"
-
+        #caused issues.
 
 
         # Add Assistant Message
