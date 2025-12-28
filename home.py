@@ -210,6 +210,10 @@ elif st.session_state['page'] == 'ai':
             response = "D06 is on the same path as the H Bus, you can use the hourly H Bus to get there, or follow its path via walking!"
         elif "p19a" in msg:
             response = "You can go to p19a by following the road Jalan Amal or the road Lingarkan Ilmu"
+        elif "mpk1" in msg:
+            response = "MPK1 is located on the 5th floor of N28, if you climb up the stairs or use the elevator, heading immedietly right will lead you to the class!"
+        elif "bk1" in msg:
+            response = "bk1 is located on the 1st floor of N28, if you enter the building from the main entrance, turning left will lead you to a narrow hallway, Bilik Kuliah 1 should be in that hall on your left!"
         #caused issues.
 
 
